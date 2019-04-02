@@ -1,0 +1,1 @@
+# OpenChrom KNIME-Connector Developer Manual
