@@ -1,1 +1,1 @@
-# OpenChrom KNIME Connector User Manual
+# OpenChrom KNIME-Connector User Manual
