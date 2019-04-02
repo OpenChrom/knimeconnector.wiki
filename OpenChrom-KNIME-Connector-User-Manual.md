@@ -16,5 +16,11 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
 
 0. Click on *Add...*
 
-    ![install-software2](images/add-repository.png)
+    ![add-repository](images/add-repository.png)
+
+0. Add an arbitrary name and the following URL to the dialog:
+
+    https://update.openchrom.net/repositories/knime/3.3.2/repository
+
+    ![add-repository2](images/add-repository2.png)
 
