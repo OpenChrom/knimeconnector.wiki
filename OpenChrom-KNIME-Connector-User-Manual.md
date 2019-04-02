@@ -12,3 +12,5 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
 
 ![install-software2](images/install-software2.png)
 
+![install-software2](images/add-repository.png)
+
