@@ -8,9 +8,13 @@ This pages will provide you with some information on how to install and use Open
 
 OpenChrom nodes are not yet part of the [trusted community contributions](https://www.knime.com/trusted-community-contributions) or any other distribution channel you might be used to. In order to install OpenChrom nodes into KNIME, you need to add a dedicated update site to your KNIME installation.
 
-![install-software](images/install-software.png)
+0. Open the *Help* menu and select *Install new Software..."
 
-![install-software2](images/install-software2.png)
+    ![install-software](images/install-software.png)
 
-![install-software2](images/add-repository.png)
+    ![install-software2](images/install-software2.png)
+
+0. Click on *Add...*
+
+    ![install-software2](images/add-repository.png)
 
