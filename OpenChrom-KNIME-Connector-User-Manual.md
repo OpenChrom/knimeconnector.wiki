@@ -3,3 +3,4 @@ OpenChrom's [NMR-data processing](https://github.com/OpenChrom/openchromcomp/wik
 This pages will provide you with some information on how to install and use OpenChrom's KNIME nodes.
 
 [OpenChrom KNIME-Connector Installation](OpenChrom-KNIME-Connector-Installation)
+[Nodes for NMR-pre-processing](NMR-Pre-Processing)
