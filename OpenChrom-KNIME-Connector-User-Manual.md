@@ -23,8 +23,12 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
 
     ![add-repository2](images/add-repository2.png)
 
-0. Press *OK*.
-    Select the new update site, if not selected already. Make sure *Group items by category* is selected. You should now see only the *KNIME Connector* plugin.
+    Press *OK*.
+
+0. Select the new update site, if not selected already. Make sure *Group items by category* is selected. You should now see only the *KNIME Connector* plugin.
 
     ![knime-connectors](images/knime-connectors.png)
 
+    Select it and install it.
+
+0. Restart KNIME.
