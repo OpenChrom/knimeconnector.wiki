@@ -32,3 +32,9 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
     Select it and install it.
 
 0. Restart KNIME.
+
+0. The KNIME node repository should now show the OpenChrom categories and nodes.
+
+    ![knime-connectors](images/node-repository.png)
+
+    ![knime-connectors](images/node-repository2.png)
