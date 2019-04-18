@@ -10,10 +10,11 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
 ---
 
-+ Clone two projects:
++ Clone the following projects:
 
     + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
     + [https://github.com/OpenChrom/openchromcomp](https://github.com/OpenChrom/openchromcomp)
+    + [https://github.com/OpenChrom/processornmrbase](https://github.com/OpenChrom/processornmrbase)
 
 + Check-out the `develop` branch for all projects.
 
