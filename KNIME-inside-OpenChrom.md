@@ -27,6 +27,6 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
   ![alt text](pics/import-1.png  "alt text")
 
-Select all projects and press "Finish".
++ Select all projects and press "Finish".
 
   ![alt text](pics/import-2.png  "alt text")
