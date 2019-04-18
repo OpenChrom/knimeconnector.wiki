@@ -2,29 +2,29 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
 # SDK-Setup
 
-+ Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
+0. Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
 
-+ Check-out the `develop` branch:  `git checkout develop`
+0. Check-out the `develop` branch:  `git checkout develop`
 
-+ Start Eclipse, preferably with a fresh workspace.
+0. Start Eclipse, preferably with a fresh workspace.
 
-+ Start the import wizard and select "Existing Projects into Workspace"
+0. Start the import wizard and select "Existing Projects into Workspace"
 
-![alt text](pics/import-1.png  "alt text")
+  ![alt text](pics/import-1.png  "alt text")
 
-Select all projects and press "Finish".
+  Select all projects and press "Finish".
 
-![alt text](pics/import-2.png  "alt text")
+  ![alt text](pics/import-2.png  "alt text")
 
 A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
 
-+ Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
+0. Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
 
-![alt text](pics/select-tp.png  "alt text")
+  ![alt text](pics/select-tp.png  "alt text")
 
-After the target platform has been resolved (this can take some time), there should be no errors left in the workspace and you are ready to go.
+  After the target platform has been resolved (this can take some time), there should be no errors left in the workspace and you are ready to go.
 
-![alt text](pics/loaded-tp.png  "alt text")
+  ![alt text](pics/loaded-tp.png  "alt text")
 
 ## Starting
 
