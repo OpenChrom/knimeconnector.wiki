@@ -9,6 +9,9 @@
 
 + Start Eclipse, preferably with a fresh workspace.
 
+  Hint: We use the *Java Perspective* here.
+  ![java-perspective](pics/java-perspective.png)
+
 + Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
 
 ![alt text](pics/import-1.png  "alt text")
