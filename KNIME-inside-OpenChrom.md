@@ -10,30 +10,32 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
 ---
 
-+ Clone the following projects:
+0. Clone the following projects:
 
     + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
     + [https://github.com/OpenChrom/openchromcomp](https://github.com/OpenChrom/openchromcomp)
     + [https://github.com/OpenChrom/processornmrbase](https://github.com/OpenChrom/processornmrbase)
 
-+ Check-out the `develop` branch for all projects.
+0. Check-out the `develop` branch for all projects.
 
-+ Start Eclipse, preferably with a fresh workspace.
+0. Start Eclipse, preferably with a fresh workspace.
 
   Hint: We use the *RCP and RAP* Edition of Eclipse but use the *Java Perspective* here.
 
   ![java-perspective](pics/java-perspective.png)
 
-+ Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
+0. Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
 
   ![alt text](pics/import-1.png  "alt text")
 
-+ Select all projects and press "Finish".
+0. Select all projects and press "Finish".
 
   ![alt text](pics/import-2.png  "alt text")
 
-+ Press `Ctrl+R` and open the Target Definition *KNIME-AP-3.7-OpenChrom.target*.
+0. Press `Ctrl+R` and open the Target Definition *KNIME-AP-3.7-OpenChrom.target*.
 
   ![open-target](pics/open-target.png)
 
-  Wait until the target is resolved. It can take some time.
+  Wait until the target is resolved. This can take some time.
+
+0. Click on Set as Active Target Platform.
