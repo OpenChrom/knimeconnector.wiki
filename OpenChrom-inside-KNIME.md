@@ -10,21 +10,21 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
 0. Start the import wizard and select "Existing Projects into Workspace"
 
-  ![alt text](pics/import-1.png  "alt text")
+   ![alt text](pics/import-1.png  "alt text")
 
-  Select all projects and press "Finish".
+0. Select all projects and press "Finish".
 
-  ![alt text](pics/import-2.png  "alt text")
+   ![alt text](pics/import-2.png  "alt text")
 
-A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
+   A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
 
 0. Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
 
-  ![alt text](pics/select-tp.png  "alt text")
+   ![alt text](pics/select-tp.png  "alt text")
 
-  After the target platform has been resolved (this can take some time), there should be no errors left in the workspace and you are ready to go.
+   After the target platform has been resolved (this can take some time), there should be no errors left in the workspace and you are ready to go.
 
-  ![alt text](pics/loaded-tp.png  "alt text")
+   ![alt text](pics/loaded-tp.png  "alt text")
 
 ## Starting
 
