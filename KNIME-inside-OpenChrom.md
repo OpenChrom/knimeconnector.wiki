@@ -25,8 +25,8 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
 + Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
 
-![alt text](pics/import-1.png  "alt text")
+  ![alt text](pics/import-1.png  "alt text")
 
 Select all projects and press "Finish".
 
-![alt text](pics/import-2.png  "alt text")
+  ![alt text](pics/import-2.png  "alt text")
