@@ -9,7 +9,7 @@
 
 + Start Eclipse, preferably with a fresh workspace.
 
-  Hint: We use the *Java Perspective* here.
+  Hint: We use the *RCP and RAP* Edition of Eclipse but use the *Java Perspective* here.
 
   ![java-perspective](pics/java-perspective.png)
 
