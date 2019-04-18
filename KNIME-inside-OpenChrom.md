@@ -32,9 +32,7 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
    ![alt text](pics/import-2.png  "alt text")
 
-0. Press `Ctrl+R` and open the Target Definition *KNIME-AP-3.7-OpenChrom.target*.
-
-   ![open-target](pics/open-target.png)
+0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime-3.4.target*.
 
     Wait until the target is resolved. This can take some time.
 
