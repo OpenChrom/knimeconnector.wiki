@@ -1,11 +1,11 @@
 # SDK-Setup
 
-+ Clone two projects
++ Clone two projects:
 
     + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
     + [https://github.com/OpenChrom/openchromcomp](https://github.com/OpenChrom/openchromcomp)
 
-+ Check-out the `develop` branch:  `git checkout develop`
++ Check-out the `develop` branch for all projects.
 
 + Start Eclipse, preferably with a fresh workspace.
 
