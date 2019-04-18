@@ -30,3 +30,7 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 + Select all projects and press "Finish".
 
   ![alt text](pics/import-2.png  "alt text")
+
++ Press `Ctrl+R` and open the Target Definition *KNIME-AP-3.7-OpenChrom.target*.
+
+  ![open-target](pics/target-definition.png)
