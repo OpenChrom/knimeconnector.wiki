@@ -42,3 +42,5 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
    Click on the *Launch an Eclipse application* or *Launch an Eclipse application in debug mode* in the upper-right corner.
 
 0. Open the *Data Analysis* Perspective.
+
+0. In the Project Explorer on the left, right-click and choose *New* &rightarrow; *Project...*.
