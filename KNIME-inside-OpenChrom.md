@@ -43,4 +43,4 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
 0. Open the *Data Analysis* Perspective.
 
-0. In the Project Explorer on the left, right-click and choose *New* &rightarrow; *Project...*.
+0. In the Project Explorer on the left, right-click and choose *New* &rightarrow; *Project...* &rightarrow; *New KNIME Workflow*.
