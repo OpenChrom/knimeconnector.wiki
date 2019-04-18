@@ -40,5 +40,3 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
 0. Press `Ctrl+R` and open the product configuration *openchrom.compilation.community.product*.
    Click on the *Launch an Eclipse application* or *Launch an Eclipse application in debug mode* in the upper-right corner.
-
-    ![launch-product](pics/launch-product.png)
