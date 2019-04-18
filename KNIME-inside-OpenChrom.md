@@ -9,7 +9,7 @@
 
 + Start Eclipse, preferably with a fresh workspace.
 
-+ Start the import wizard and select "Existing Projects into Workspace"
++ For all repositories, start the import wizard and select "Existing Projects into Workspace"
 
 ![alt text](images/import-1.png  "alt text")
 
