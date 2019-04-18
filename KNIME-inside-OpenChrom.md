@@ -40,4 +40,4 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 
 0. Click on Set as *Active Target Platform*.
 
-    ![resolved-target](resolved-target.png)
+    ![resolved-target](pics/resolved-target.png)
