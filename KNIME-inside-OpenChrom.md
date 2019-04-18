@@ -1,5 +1,15 @@
 # SDK-Setup
 
+## Preparations
+
+### Java 8
+OpenChrom is developed using **Java 8**. Make sure you have [Java SE Development KIT 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) installed.
+
+### Eclipse IDE
+OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclipse for RCP and RAP Developers](https://www.eclipse.org/downloads/packages/release/2018-12/r/eclipse-ide-rcp-and-rap-developers).
+
+---
+
 + Clone two projects:
 
     + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
@@ -9,10 +19,14 @@
 
 + Start Eclipse, preferably with a fresh workspace.
 
+  Hint: We use the *RCP and RAP* Edition of Eclipse but use the *Java Perspective* here.
+
+  ![java-perspective](pics/java-perspective.png)
+
 + Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
 
-![alt text](pics/import-1.png  "alt text")
+  ![alt text](pics/import-1.png  "alt text")
 
-Select all projects and press "Finish".
++ Select all projects and press "Finish".
 
-![alt text](pics/import-2.png  "alt text")
+  ![alt text](pics/import-2.png  "alt text")
