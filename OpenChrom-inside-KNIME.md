@@ -1,3 +1,5 @@
+Please make sure you are familiar with with a [basic KNIME development setup](https://github.com/knime/knime-sdk-setup).
+
 # SDK-Setup
 
 + Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
