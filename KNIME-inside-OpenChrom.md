@@ -44,3 +44,7 @@ OpenChrom is developed using Eclipse. Download (and install if necessary) [Eclip
 0. Open the *Data Analysis* Perspective.
 
 0. In the Project Explorer on the left, right-click and choose *New* &rightarrow; *Project...* &rightarrow; *New KNIME Workflow*.
+
+   The KNIME workflow editor opens up.
+
+   Currently, there is no dedicated KNIME perspective in OpenChrom. Therefore the 'new KNIME project' workaround is always necessary to open up the KNIME workflow editor.
