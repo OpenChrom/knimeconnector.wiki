@@ -1,6 +1,6 @@
 # SDK-Setup
 
-##[Preparations](SDK-preparations)
+## [Preparations](SDK-preparations)
 
 0. Clone the following projects:
 
