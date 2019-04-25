@@ -28,7 +28,7 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
    A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
 
-0. Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
+0. Open the `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platform*.
 
    ![alt text](pics/select-tp.png  "alt text")
 
