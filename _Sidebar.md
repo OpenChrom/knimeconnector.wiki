@@ -4,8 +4,8 @@
 
 #### Documentation
 
-+ [User Manual](OpenChrom-KNIME-Connector-User-Manual)
-+ [Developer Manual](OpenChrom-KNIME-Connector-Developer-Manual)
++ [User Manual](OpenChrom-KNIME-Integration-User-Manual)
++ [Developer Manual](OpenChrom-KNIME-Integration-Developer-Manual)
 
 #### Contributing
 
