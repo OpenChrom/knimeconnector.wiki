@@ -38,6 +38,8 @@
 
    ![knime-features](pics/deprecated-knime-features.png) 
 
+   Save the feature.
+
    ![community-feature-with-knime](pics/community-feature-with-knime.png) 
 
 
@@ -51,3 +53,5 @@
    The KNIME workflow editor opens up.
 
    Currently, there is no dedicated KNIME perspective in OpenChrom. Therefore the 'new KNIME project' workaround is always necessary to open up the KNIME workflow editor.
+
+![openchrom-with-knime](pics/openchrom-with-knime.png)
