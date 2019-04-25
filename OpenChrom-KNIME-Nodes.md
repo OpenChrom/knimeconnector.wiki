@@ -8,7 +8,6 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
     + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
     + [https://github.com/OpenChrom/openchromcomp](https://github.com/OpenChrom/openchromcomp)
-    + [https://github.com/OpenChrom/processornmrbase](https://github.com/OpenChrom/processornmrbase)
 
 0. Check-out the `develop` branch for all projects.
 
