@@ -2,35 +2,35 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
 # SDK-Setup
 
-+ Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
+0. Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
 
-+ Check-out the `develop` branch:  `git checkout develop`
+0. Check-out the `develop` branch:  `git checkout develop`
 
-+ Start Eclipse, preferably with a fresh workspace.
+0. Start Eclipse, preferably with a fresh workspace.
 
-+ Start the import wizard and select "Existing Projects into Workspace"
+0. Start the import wizard and select "Existing Projects into Workspace"
 
-![alt text](images/import-1.png  "alt text")
+   ![alt text](pics/import-1.png  "alt text")
 
-Select all projects and press "Finish".
+0. Select all projects and press "Finish".
 
-![alt text](images/import-2.png  "alt text")
+   ![alt text](pics/import-2.png  "alt text")
 
-A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
+   A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
 
-+ Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
+0. Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
 
-![alt text](images/select-tp.png  "alt text")
+   ![alt text](pics/select-tp.png  "alt text")
 
-After the target platform has been resolved (this can take some time), there should be no errors left in the workspace and you are ready to go.
+   After the target platform has been resolved (this can take some time), there should be no errors left in the workspace and you are ready to go.
 
-![alt text](images/loaded-tp.png  "alt text")
+   ![alt text](pics/loaded-tp.png  "alt text")
 
 ## Starting
 
 To start KNIME, right-click on *KNIME Analytics Platform.launch* and select *Run As* or *Debug As*  *KNIME Analytics Platform*.
 
-![alt text](images/start-knime.png  "alt text")
+![alt text](pics/start-knime.png  "alt text")
 
 
 ## Some More Details
@@ -48,4 +48,4 @@ To do so, check out all existing projects from [OpenChrom NMR processing](https:
 
 `git checkout develop`
 
-![alt text](images/openchrom-nmr.png  "alt text")
+![alt text](pics/openchrom-nmr.png  "alt text")
