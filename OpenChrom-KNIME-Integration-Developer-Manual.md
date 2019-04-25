@@ -1,3 +1,3 @@
-[OpenChrom nodes inside KNIME](OpenChrom-inside-KNIME)
+[OpenChrom KNIME Nodes](OpenChrom-KNIME-Nodes)
 
 [KNIME nodes inside OpenChrom](KNIME-inside-OpenChrom)
