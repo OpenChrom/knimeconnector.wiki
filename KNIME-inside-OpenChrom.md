@@ -24,11 +24,22 @@
 
    ![alt text](pics/import-2.png  "alt text")
 
-0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime-3.4.target*.
+0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime.target*.
 
     Wait until the target is resolved. This can take some time.
 
 0. Click on Set as *Active Target Platform*.
+
+0. Press `Ctrl+R` and open `net.openchrom.rcp.compilation.community.feature`.
+
+   ![community-feature](pics/community-feature.png) 
+
+   Add the two KNIME features.
+
+   ![knime-features](pics/deprecated-knime-features.png) 
+
+   ![community-feature-with-knime](pics/community-feature-with-knime.png) 
+
 
 0. Press `Ctrl+R` and open the product configuration *openchrom.compilation.community.product*.
    Click on the *Launch an Eclipse application* or *Launch an Eclipse application in debug mode* in the upper-right corner.
