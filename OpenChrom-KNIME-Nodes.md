@@ -7,7 +7,6 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 0. Clone the following projects:
 
     + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
-    + [https://github.com/OpenChrom/openchromcomp](https://github.com/OpenChrom/openchromcomp)
 
 0. Check-out the `develop` branch for all projects.
 
