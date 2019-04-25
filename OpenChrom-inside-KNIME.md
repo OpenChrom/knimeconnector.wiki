@@ -4,11 +4,19 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
 # SDK-Setup
 
-0. Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
+0. Clone the following projects:
 
-0. Check-out the `develop` branch:  `git checkout develop`
+    + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
+    + [https://github.com/OpenChrom/openchromcomp](https://github.com/OpenChrom/openchromcomp)
+    + [https://github.com/OpenChrom/processornmrbase](https://github.com/OpenChrom/processornmrbase)
+
+0. Check-out the `develop` branch for all projects.
 
 0. Start Eclipse, preferably with a fresh workspace.
+
+   Hint: We use the *RCP and RAP* Edition of Eclipse but use the *Java Perspective* here.
+
+   ![java-perspective](pics/java-perspective.png)
 
 0. Start the import wizard and select "Existing Projects into Workspace"
 
