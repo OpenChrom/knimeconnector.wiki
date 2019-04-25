@@ -18,11 +18,11 @@
 
 0. Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
 
-   ![alt text](pics/import-1.png  "alt text")
+   ![mport-1](pics/import-1.png)
 
 0. Select all projects and press "Finish".
 
-   ![alt text](pics/import-2.png  "alt text")
+   ![mport-1](pics/import-2.png)
 
 0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime.target*.
 
