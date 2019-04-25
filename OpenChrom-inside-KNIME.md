@@ -58,4 +58,4 @@ To do so, check out all existing projects from [OpenChrom NMR processing](https:
 
 `git checkout develop`
 
-![alt text](pics/openchrom-nmr.png  "alt text")
+![openchrom-nmr](pics/openchrom-nmr.png)
