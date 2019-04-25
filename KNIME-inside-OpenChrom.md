@@ -24,7 +24,7 @@
 
    ![alt text](pics/import-2.png  "alt text")
 
-0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime-3.5.target*.
+0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime.target*.
 
     Wait until the target is resolved. This can take some time.
 
