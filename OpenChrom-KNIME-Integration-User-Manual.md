@@ -1,5 +1,5 @@
 This pages will provide you with some information on how to install and use OpenChrom's KNIME nodes.
 
-+ [Installation]()
++ [OpenChrom KNIME nodes](OpenChrom-KNIME-nodes)
 
 + [Nodes for NMR Pre-Processing](NMR-Pre-Processing)
