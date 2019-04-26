@@ -17,7 +17,7 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
 
     Press *OK*.
 
-0. Select the new update site, if not selected already. Make sure *Group items by category* is selected. You should now see the *OpenChrom KNIME nodes* feature.
+0. Select the new update site, if not selected already. You should now see the *OpenChrom KNIME nodes* feature.
 
     ![openchrom-knime-repository](pics/openchrom-knime-repository.png)
 
