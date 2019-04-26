@@ -18,11 +18,11 @@
 
 0. Import all repositories into the workspace using the import wizard (*Existing Projects into Workspace*)
 
-   ![alt text](pics/import-1.png  "alt text")
+   ![mport-1](pics/import-1.png)
 
 0. Select all projects and press "Finish".
 
-   ![alt text](pics/import-2.png  "alt text")
+   ![mport-1](pics/import-2.png)
 
 0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime.target*.
 
@@ -38,6 +38,8 @@
 
    ![knime-features](pics/deprecated-knime-features.png) 
 
+   Save the feature.
+
    ![community-feature-with-knime](pics/community-feature-with-knime.png) 
 
 
@@ -51,3 +53,5 @@
    The KNIME workflow editor opens up.
 
    Currently, there is no dedicated KNIME perspective in OpenChrom. Therefore the 'new KNIME project' workaround is always necessary to open up the KNIME workflow editor.
+
+![openchrom-with-knime](pics/openchrom-with-knime.png)

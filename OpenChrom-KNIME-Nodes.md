@@ -1,12 +1,20 @@
 Please make sure you are familiar with with a [basic KNIME development setup](https://github.com/knime/knime-sdk-setup).
 
+# [Preparations](SDK-Preparations)
+
 # SDK-Setup
 
-0. Clone this project: `git clone git@github.com:OpenChrom/knimeconnector.git`
+0. Clone the following projects:
 
-0. Check-out the `develop` branch:  `git checkout develop`
+    + [https://github.com/OpenChrom/knimeconnector](https://github.com/OpenChrom/knimeconnector)
+
+0. Check-out the `develop` branch for all projects.
 
 0. Start Eclipse, preferably with a fresh workspace.
+
+   Hint: We use the *RCP and RAP* Edition of Eclipse but use the *Java Perspective* here.
+
+   ![java-perspective](pics/java-perspective.png)
 
 0. Start the import wizard and select "Existing Projects into Workspace"
 
@@ -18,7 +26,7 @@ Please make sure you are familiar with with a [basic KNIME development setup](ht
 
    A minimum setup would include just the `knimeconnector.targetplatform.knime` project.
 
-0. Open The `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platoform*.
+0. Open the `KNIME-AP-OpenChrom.target` and click on *Set as active Target Platform*.
 
    ![alt text](pics/select-tp.png  "alt text")
 
@@ -48,4 +56,4 @@ To do so, check out all existing projects from [OpenChrom NMR processing](https:
 
 `git checkout develop`
 
-![alt text](pics/openchrom-nmr.png  "alt text")
+![openchrom-nmr](pics/openchrom-nmr.png)
