@@ -11,15 +11,15 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
     ![add-repository](pics/add-repository.png)
 
 0. Add an arbitrary name and the following URL to the dialog:
-    https://update.openchrom.net/repositories/knime/3.3.2/repository
+    https://update.openchrom.net/repositories/knime
 
-    ![add-repository2](pics/add-repository2.png)
+    ![add-openchrom-knime-repository](pics/add-openchrom-knime-repository.png)
 
     Press *OK*.
 
-0. Select the new update site, if not selected already. Make sure *Group items by category* is selected. You should now see only the *KNIME Connector* plugin.
+0. Select the new update site, if not selected already. Make sure *Group items by category* is selected. You should now see the *OpenChrom KNIME nodes* feature.
 
-    ![knime-connectors](pics/knime-connectors.png)
+    ![openchrom-knime-repository](pics/openchrom-knime-repository.png)
 
     Select it and install it.
 
