@@ -28,5 +28,3 @@ OpenChrom nodes are not yet part of the [trusted community contributions](https:
 0. The KNIME node repository should now show the OpenChrom categories and nodes.
 
     ![knime-connectors](pics/node-repository.png)
-
-    ![knime-connectors](pics/node-repository2.png)
