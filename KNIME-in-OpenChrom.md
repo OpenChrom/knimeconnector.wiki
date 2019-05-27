@@ -24,13 +24,13 @@
 
    ![mport-1](pics/import-2.png)
 
-0. Press `Ctrl+R` and open the Target Definition *openchrom.community.knime.target*.
+0. Press `Shift+Ctrl+R` and open the Target Definition *openchrom.community.knime.target*.
 
     Wait until the target is resolved. This can take some time.
 
 0. Click on Set as *Active Target Platform*.
 
-0. Press `Ctrl+R` and open `net.openchrom.rcp.compilation.community.feature`.
+0. Press `Shift+Ctrl+R` and open `net.openchrom.rcp.compilation.community.feature`.
 
    ![community-feature](pics/community-feature.png) 
 
@@ -43,7 +43,7 @@
    ![community-feature-with-knime](pics/community-feature-with-knime.png) 
 
 
-0. Press `Ctrl+R` and open the product configuration *openchrom.compilation.community.product*.
+0. Press `Shift+Ctrl+R` and open the product configuration *openchrom.compilation.community.product*.
    Click on the *Launch an Eclipse application* or *Launch an Eclipse application in debug mode* in the upper-right corner.
 
 0. Open the *Data Analysis* Perspective.
