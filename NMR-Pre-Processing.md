@@ -2,4 +2,4 @@ OpenChrom's [NMR data processing](https://github.com/OpenChrom/openchromcomp/wik
 
 You can download an example workflow [here](OpenChrom-NMR-Processing-Showcase.knwf).
 
-![example-workflow](pics/example-workflow.png)
+![example-workflow](pics/openchrom-nmr-showcase-workflow.png)
